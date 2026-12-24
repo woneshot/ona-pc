@@ -1,6 +1,6 @@
 # ОНА — ПК-версия
 
-**EN.** A fullscreen 56-slide interactive presentation with automatic video, sound, 3D characters and small playable scenes.
+**EN.** A fullscreen 56-slide interactive presentation with automatic video, sound, 3D characters and small playable scenes. The project won **1st place** at the 2026 BGUIR hackathon.
 
 **RU.** Полноэкранная интерактивная презентация проекта «ОНА»: 56 слайдов, видео со звуком, вращение 3D-героинь и игровые механики. Проект занял **1-е место** на хакатоне БГУИР (2026).
 
