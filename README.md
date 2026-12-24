@@ -1,9 +1,9 @@
 <div align="center">
   <h1>ONA · ОНА — PC Edition</h1>
-  <p><strong>1st-place hackathon project — full-screen interactive presentation for team «Шустрый хог 2.6»</strong><br/>
-  <em>Победитель хакатона БГУИР (1 место) — полноэкранная интерактивная презентация команды «Шустрый хог 2.6»</em></p>
+  <p><strong>Interactive PC presentation for the ONA game project — 1st place at the 2026 BGUIR hackathon</strong><br/>
+  <em>Интерактивная ПК-презентация проекта «ОНА» — 1 место на хакатоне БГУИР (2026)</em></p>
   <p>
-    <img src="https://img.shields.io/badge/Award-1st%20Place%20%C2%B7%20BSUIR%20Hackathon-FFD166" alt="1st place at BSUIR hackathon">
+    <img src="https://img.shields.io/badge/Award-1st%20Place%20%C2%B7%20BGUIR%202026-FFD166" alt="1st place at BGUIR hackathon 2026">
     <img src="https://img.shields.io/badge/HTML-CSS-JS-E34F26?logo=html5&logoColor=white" alt="HTML CSS JS">
     <img src="https://img.shields.io/badge/Format-16%3A9%20Interactive-7C3AED" alt="Interactive presentation">
     <img src="https://img.shields.io/badge/Deploy-GitHub%20Pages-222222?logo=githubpages&logoColor=white" alt="GitHub Pages">
@@ -13,9 +13,9 @@
 
 ## Overview · Обзор
 
-A full-screen interactive PC presentation with **56 slides**, automatic video playback, sound, 3D characters and small game mechanics. The project took **1st place at the BSUIR hackathon**.
+A full-screen interactive PC presentation created for **ONA**, a narrative 3D adventure by team **Шустрый хог 2.6** that took **1st place at the 2026 BGUIR hackathon**. It includes **56 slides**, automatic video playback, sound, 3D characters and small game mechanics.
 
-Полноэкранная интерактивная ПК-презентация: **56 слайдов**, автоматические видео, прохождение со звуком, вращение 3D-героинь и игровые механики. Проект занял **1 место на хакатоне БГУИР**.
+Полноэкранная интерактивная ПК-презентация проекта **«ОНА»** — сюжетного 3D-приключения команды **«Шустрый хог 2.6»**, занявшего **1 место на хакатоне БГУИР (2026)**. Внутри: **56 слайдов**, автоматические видео, звук, вращение 3D-героинь и игровые механики.
 
 ## Controls · Управление
 
@@ -36,4 +36,5 @@ A full-screen interactive PC presentation with **56 slides**, automatic video pl
 ## Links · Ссылки
 
 - [Live demo · Демо](https://woneshot.github.io/ona-pc/)
+- [Main game repository · Репозиторий игры](https://github.com/ivanchik22827/Hakakotch2)
 - [Mobile version · Мобильная версия](https://github.com/woneshot/ona)
